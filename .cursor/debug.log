@@ -1,0 +1,115 @@
+{"location":"middleware.ts:root","message":"Root middleware entry","data":{"path":"/login"},"timestamp":1770433362890,"sessionId":"debug-session","hypothesisId":"H5"}
+{"location":"middleware.ts:updateSession","message":"Middleware entry","data":{"path":"/login","hasUrl":true,"hasKey":true,"urlLen":40,"keyPrefix":"sb_publishab"},"timestamp":1770433362891,"sessionId":"debug-session","hypothesisId":"H1"}
+{"location":"middleware.ts:beforeCreateClient","message":"Before createServerClient","data":{"path":"/login"},"timestamp":1770433362894,"sessionId":"debug-session","hypothesisId":"H2"}
+{"location":"middleware.ts:beforeGetUser","message":"Before getUser","data":{"path":"/login"},"timestamp":1770433362901,"sessionId":"debug-session","hypothesisId":"H2"}
+{"location":"middleware.ts:success","message":"Middleware completed","data":{"path":"/login"},"timestamp":1770433363378,"sessionId":"debug-session","hypothesisId":"H5"}
+{"location":"middleware.ts:root","message":"Root middleware entry","data":{"path":"/"},"timestamp":1770433387398,"sessionId":"debug-session","hypothesisId":"H5"}
+{"location":"middleware.ts:updateSession","message":"Middleware entry","data":{"path":"/","hasUrl":true,"hasKey":true,"urlLen":40,"keyPrefix":"sb_publishab"},"timestamp":1770433387398,"sessionId":"debug-session","hypothesisId":"H1"}
+{"location":"middleware.ts:beforeCreateClient","message":"Before createServerClient","data":{"path":"/"},"timestamp":1770433387399,"sessionId":"debug-session","hypothesisId":"H2"}
+{"location":"middleware.ts:beforeGetUser","message":"Before getUser","data":{"path":"/"},"timestamp":1770433387401,"sessionId":"debug-session","hypothesisId":"H2"}
+{"location":"middleware.ts:success","message":"Middleware completed","data":{"path":"/"},"timestamp":1770433387503,"sessionId":"debug-session","hypothesisId":"H5"}
+{"location":"middleware.ts:root","message":"Root middleware entry","data":{"path":"/"},"timestamp":1770433389185,"sessionId":"debug-session","hypothesisId":"H5"}
+{"location":"middleware.ts:beforeCreateClient","message":"Before createServerClient","data":{"path":"/"},"timestamp":1770433389185,"sessionId":"debug-session","hypothesisId":"H2"}
+{"location":"middleware.ts:updateSession","message":"Middleware entry","data":{"path":"/","hasUrl":true,"hasKey":true,"urlLen":40,"keyPrefix":"sb_publishab"},"timestamp":1770433389185,"sessionId":"debug-session","hypothesisId":"H1"}
+{"location":"middleware.ts:beforeGetUser","message":"Before getUser","data":{"path":"/"},"timestamp":1770433389187,"sessionId":"debug-session","hypothesisId":"H2"}
+{"location":"middleware.ts:success","message":"Middleware completed","data":{"path":"/"},"timestamp":1770433389339,"sessionId":"debug-session","hypothesisId":"H5"}
+{"location":"middleware.ts:root","message":"Root middleware entry","data":{"path":"/coach/dashboard"},"timestamp":1770433390058,"sessionId":"debug-session","hypothesisId":"H5"}
+{"location":"middleware.ts:updateSession","message":"Middleware entry","data":{"path":"/coach/dashboard","hasUrl":true,"hasKey":true,"urlLen":40,"keyPrefix":"sb_publishab"},"timestamp":1770433390058,"sessionId":"debug-session","hypothesisId":"H1"}
+{"location":"middleware.ts:beforeCreateClient","message":"Before createServerClient","data":{"path":"/coach/dashboard"},"timestamp":1770433390058,"sessionId":"debug-session","hypothesisId":"H2"}
+{"location":"middleware.ts:beforeGetUser","message":"Before getUser","data":{"path":"/coach/dashboard"},"timestamp":1770433390059,"sessionId":"debug-session","hypothesisId":"H2"}
+{"location":"middleware.ts:success","message":"Middleware completed","data":{"path":"/coach/dashboard"},"timestamp":1770433390131,"sessionId":"debug-session","hypothesisId":"H5"}
+{"location":"middleware.ts:root","message":"Root middleware entry","data":{"path":"/coach/dashboard"},"timestamp":1770433391125,"sessionId":"debug-session","hypothesisId":"H5"}
+{"location":"middleware.ts:beforeCreateClient","message":"Before createServerClient","data":{"path":"/coach/dashboard"},"timestamp":1770433391126,"sessionId":"debug-session","hypothesisId":"H2"}
+{"location":"middleware.ts:beforeGetUser","message":"Before getUser","data":{"path":"/coach/dashboard"},"timestamp":1770433391127,"sessionId":"debug-session","hypothesisId":"H2"}
+{"location":"middleware.ts:updateSession","message":"Middleware entry","data":{"path":"/coach/dashboard","hasUrl":true,"hasKey":true,"urlLen":40,"keyPrefix":"sb_publishab"},"timestamp":1770433391125,"sessionId":"debug-session","hypothesisId":"H1"}
+{"location":"middleware.ts:success","message":"Middleware completed","data":{"path":"/coach/dashboard"},"timestamp":1770433391182,"sessionId":"debug-session","hypothesisId":"H5"}
+{"location":"middleware.ts:root","message":"Root middleware entry","data":{"path":"/coach/teams"},"timestamp":1770433398940,"sessionId":"debug-session","hypothesisId":"H5"}
+{"location":"middleware.ts:updateSession","message":"Middleware entry","data":{"path":"/coach/teams","hasUrl":true,"hasKey":true,"urlLen":40,"keyPrefix":"sb_publishab"},"timestamp":1770433398940,"sessionId":"debug-session","hypothesisId":"H1"}
+{"location":"middleware.ts:beforeCreateClient","message":"Before createServerClient","data":{"path":"/coach/teams"},"timestamp":1770433398941,"sessionId":"debug-session","hypothesisId":"H2"}
+{"location":"middleware.ts:beforeGetUser","message":"Before getUser","data":{"path":"/coach/teams"},"timestamp":1770433398943,"sessionId":"debug-session","hypothesisId":"H2"}
+{"location":"middleware.ts:success","message":"Middleware completed","data":{"path":"/coach/teams"},"timestamp":1770433399054,"sessionId":"debug-session","hypothesisId":"H5"}
+{"location":"middleware.ts:root","message":"Root middleware entry","data":{"path":"/coach/teams"},"timestamp":1770433399606,"sessionId":"debug-session","hypothesisId":"H5"}
+{"location":"middleware.ts:beforeCreateClient","message":"Before createServerClient","data":{"path":"/coach/teams"},"timestamp":1770433399607,"sessionId":"debug-session","hypothesisId":"H2"}
+{"location":"middleware.ts:beforeGetUser","message":"Before getUser","data":{"path":"/coach/teams"},"timestamp":1770433399609,"sessionId":"debug-session","hypothesisId":"H2"}
+{"location":"middleware.ts:updateSession","message":"Middleware entry","data":{"path":"/coach/teams","hasUrl":true,"hasKey":true,"urlLen":40,"keyPrefix":"sb_publishab"},"timestamp":1770433399606,"sessionId":"debug-session","hypothesisId":"H1"}
+{"location":"middleware.ts:success","message":"Middleware completed","data":{"path":"/coach/teams"},"timestamp":1770433399676,"sessionId":"debug-session","hypothesisId":"H5"}
+{"location":"middleware.ts:root","message":"Root middleware entry","data":{"path":"/coach/teams/new"},"timestamp":1770433401509,"sessionId":"debug-session","hypothesisId":"H5"}
+{"location":"middleware.ts:updateSession","message":"Middleware entry","data":{"path":"/coach/teams/new","hasUrl":true,"hasKey":true,"urlLen":40,"keyPrefix":"sb_publishab"},"timestamp":1770433401509,"sessionId":"debug-session","hypothesisId":"H1"}
+{"location":"middleware.ts:beforeCreateClient","message":"Before createServerClient","data":{"path":"/coach/teams/new"},"timestamp":1770433401511,"sessionId":"debug-session","hypothesisId":"H2"}
+{"location":"middleware.ts:beforeGetUser","message":"Before getUser","data":{"path":"/coach/teams/new"},"timestamp":1770433401513,"sessionId":"debug-session","hypothesisId":"H2"}
+{"location":"middleware.ts:success","message":"Middleware completed","data":{"path":"/coach/teams/new"},"timestamp":1770433401573,"sessionId":"debug-session","hypothesisId":"H5"}
+{"location":"middleware.ts:root","message":"Root middleware entry","data":{"path":"/coach/teams/new"},"timestamp":1770433402128,"sessionId":"debug-session","hypothesisId":"H5"}
+{"location":"middleware.ts:updateSession","message":"Middleware entry","data":{"path":"/coach/teams/new","hasUrl":true,"hasKey":true,"urlLen":40,"keyPrefix":"sb_publishab"},"timestamp":1770433402128,"sessionId":"debug-session","hypothesisId":"H1"}
+{"location":"middleware.ts:beforeCreateClient","message":"Before createServerClient","data":{"path":"/coach/teams/new"},"timestamp":1770433402129,"sessionId":"debug-session","hypothesisId":"H2"}
+{"location":"middleware.ts:beforeGetUser","message":"Before getUser","data":{"path":"/coach/teams/new"},"timestamp":1770433402129,"sessionId":"debug-session","hypothesisId":"H2"}
+{"location":"middleware.ts:success","message":"Middleware completed","data":{"path":"/coach/teams/new"},"timestamp":1770433402176,"sessionId":"debug-session","hypothesisId":"H5"}
+{"location":"middleware.ts:root","message":"Root middleware entry","data":{"path":"/coach/results"},"timestamp":1770433406809,"sessionId":"debug-session","hypothesisId":"H5"}
+{"location":"middleware.ts:updateSession","message":"Middleware entry","data":{"path":"/coach/results","hasUrl":true,"hasKey":true,"urlLen":40,"keyPrefix":"sb_publishab"},"timestamp":1770433406809,"sessionId":"debug-session","hypothesisId":"H1"}
+{"location":"middleware.ts:beforeCreateClient","message":"Before createServerClient","data":{"path":"/coach/results"},"timestamp":1770433406810,"sessionId":"debug-session","hypothesisId":"H2"}
+{"location":"middleware.ts:beforeGetUser","message":"Before getUser","data":{"path":"/coach/results"},"timestamp":1770433406813,"sessionId":"debug-session","hypothesisId":"H2"}
+{"location":"middleware.ts:success","message":"Middleware completed","data":{"path":"/coach/results"},"timestamp":1770433406918,"sessionId":"debug-session","hypothesisId":"H5"}
+{"location":"middleware.ts:root","message":"Root middleware entry","data":{"path":"/coach/results"},"timestamp":1770433407445,"sessionId":"debug-session","hypothesisId":"H5"}
+{"location":"middleware.ts:beforeCreateClient","message":"Before createServerClient","data":{"path":"/coach/results"},"timestamp":1770433407446,"sessionId":"debug-session","hypothesisId":"H2"}
+{"location":"middleware.ts:beforeGetUser","message":"Before getUser","data":{"path":"/coach/results"},"timestamp":1770433407446,"sessionId":"debug-session","hypothesisId":"H2"}
+{"location":"middleware.ts:updateSession","message":"Middleware entry","data":{"path":"/coach/results","hasUrl":true,"hasKey":true,"urlLen":40,"keyPrefix":"sb_publishab"},"timestamp":1770433407445,"sessionId":"debug-session","hypothesisId":"H1"}
+{"location":"middleware.ts:success","message":"Middleware completed","data":{"path":"/coach/results"},"timestamp":1770433407529,"sessionId":"debug-session","hypothesisId":"H5"}
+{"location":"middleware.ts:root","message":"Root middleware entry","data":{"path":"/coach/profile"},"timestamp":1770433407760,"sessionId":"debug-session","hypothesisId":"H5"}
+{"location":"middleware.ts:updateSession","message":"Middleware entry","data":{"path":"/coach/profile","hasUrl":true,"hasKey":true,"urlLen":40,"keyPrefix":"sb_publishab"},"timestamp":1770433407760,"sessionId":"debug-session","hypothesisId":"H1"}
+{"location":"middleware.ts:beforeCreateClient","message":"Before createServerClient","data":{"path":"/coach/profile"},"timestamp":1770433407761,"sessionId":"debug-session","hypothesisId":"H2"}
+{"location":"middleware.ts:beforeGetUser","message":"Before getUser","data":{"path":"/coach/profile"},"timestamp":1770433407762,"sessionId":"debug-session","hypothesisId":"H2"}
+{"location":"middleware.ts:success","message":"Middleware completed","data":{"path":"/coach/profile"},"timestamp":1770433407856,"sessionId":"debug-session","hypothesisId":"H5"}
+{"location":"middleware.ts:root","message":"Root middleware entry","data":{"path":"/coach/profile"},"timestamp":1770433408380,"sessionId":"debug-session","hypothesisId":"H5"}
+{"location":"middleware.ts:updateSession","message":"Middleware entry","data":{"path":"/coach/profile","hasUrl":true,"hasKey":true,"urlLen":40,"keyPrefix":"sb_publishab"},"timestamp":1770433408380,"sessionId":"debug-session","hypothesisId":"H1"}
+{"location":"middleware.ts:beforeCreateClient","message":"Before createServerClient","data":{"path":"/coach/profile"},"timestamp":1770433408381,"sessionId":"debug-session","hypothesisId":"H2"}
+{"location":"middleware.ts:beforeGetUser","message":"Before getUser","data":{"path":"/coach/profile"},"timestamp":1770433408384,"sessionId":"debug-session","hypothesisId":"H2"}
+{"location":"middleware.ts:success","message":"Middleware completed","data":{"path":"/coach/profile"},"timestamp":1770433408571,"sessionId":"debug-session","hypothesisId":"H5"}
+{"location":"middleware.ts:root","message":"Root middleware entry","data":{"path":"/coach/players"},"timestamp":1770433443435,"sessionId":"debug-session","hypothesisId":"H5"}
+{"location":"middleware.ts:updateSession","message":"Middleware entry","data":{"path":"/coach/players","hasUrl":true,"hasKey":true,"urlLen":40,"keyPrefix":"sb_publishab"},"timestamp":1770433443435,"sessionId":"debug-session","hypothesisId":"H1"}
+{"location":"middleware.ts:beforeCreateClient","message":"Before createServerClient","data":{"path":"/coach/players"},"timestamp":1770433443437,"sessionId":"debug-session","hypothesisId":"H2"}
+{"location":"middleware.ts:beforeGetUser","message":"Before getUser","data":{"path":"/coach/players"},"timestamp":1770433443438,"sessionId":"debug-session","hypothesisId":"H2"}
+{"location":"middleware.ts:success","message":"Middleware completed","data":{"path":"/coach/players"},"timestamp":1770433443705,"sessionId":"debug-session","hypothesisId":"H5"}
+{"location":"middleware.ts:root","message":"Root middleware entry","data":{"path":"/coach/players"},"timestamp":1770433445431,"sessionId":"debug-session","hypothesisId":"H5"}
+{"location":"middleware.ts:updateSession","message":"Middleware entry","data":{"path":"/coach/players","hasUrl":true,"hasKey":true,"urlLen":40,"keyPrefix":"sb_publishab"},"timestamp":1770433445431,"sessionId":"debug-session","hypothesisId":"H1"}
+{"location":"middleware.ts:beforeCreateClient","message":"Before createServerClient","data":{"path":"/coach/players"},"timestamp":1770433445432,"sessionId":"debug-session","hypothesisId":"H2"}
+{"location":"middleware.ts:beforeGetUser","message":"Before getUser","data":{"path":"/coach/players"},"timestamp":1770433445433,"sessionId":"debug-session","hypothesisId":"H2"}
+{"location":"middleware.ts:success","message":"Middleware completed","data":{"path":"/coach/players"},"timestamp":1770433445526,"sessionId":"debug-session","hypothesisId":"H5"}
+{"location":"middleware.ts:root","message":"Root middleware entry","data":{"path":"/coach/players"},"timestamp":1770433445627,"sessionId":"debug-session","hypothesisId":"H5"}
+{"location":"middleware.ts:beforeCreateClient","message":"Before createServerClient","data":{"path":"/coach/players"},"timestamp":1770433445628,"sessionId":"debug-session","hypothesisId":"H2"}
+{"location":"middleware.ts:updateSession","message":"Middleware entry","data":{"path":"/coach/players","hasUrl":true,"hasKey":true,"urlLen":40,"keyPrefix":"sb_publishab"},"timestamp":1770433445628,"sessionId":"debug-session","hypothesisId":"H1"}
+{"location":"middleware.ts:beforeGetUser","message":"Before getUser","data":{"path":"/coach/players"},"timestamp":1770433445628,"sessionId":"debug-session","hypothesisId":"H2"}
+{"location":"middleware.ts:success","message":"Middleware completed","data":{"path":"/coach/players"},"timestamp":1770433445718,"sessionId":"debug-session","hypothesisId":"H5"}
+{"location":"middleware.ts:root","message":"Root middleware entry","data":{"path":"/coach/results"},"timestamp":1770433457126,"sessionId":"debug-session","hypothesisId":"H5"}
+{"location":"middleware.ts:updateSession","message":"Middleware entry","data":{"path":"/coach/results","hasUrl":true,"hasKey":true,"urlLen":40,"keyPrefix":"sb_publishab"},"timestamp":1770433457126,"sessionId":"debug-session","hypothesisId":"H1"}
+{"location":"middleware.ts:beforeCreateClient","message":"Before createServerClient","data":{"path":"/coach/results"},"timestamp":1770433457127,"sessionId":"debug-session","hypothesisId":"H2"}
+{"location":"middleware.ts:beforeGetUser","message":"Before getUser","data":{"path":"/coach/results"},"timestamp":1770433457128,"sessionId":"debug-session","hypothesisId":"H2"}
+{"location":"middleware.ts:success","message":"Middleware completed","data":{"path":"/coach/results"},"timestamp":1770433457226,"sessionId":"debug-session","hypothesisId":"H5"}
+{"location":"middleware.ts:root","message":"Root middleware entry","data":{"path":"/coach"},"timestamp":1770433486589,"sessionId":"debug-session","hypothesisId":"H5"}
+{"location":"middleware.ts:updateSession","message":"Middleware entry","data":{"path":"/coach","hasUrl":true,"hasKey":true,"urlLen":40,"keyPrefix":"sb_publishab"},"timestamp":1770433486589,"sessionId":"debug-session","hypothesisId":"H1"}
+{"location":"middleware.ts:beforeCreateClient","message":"Before createServerClient","data":{"path":"/coach"},"timestamp":1770433486590,"sessionId":"debug-session","hypothesisId":"H2"}
+{"location":"middleware.ts:beforeGetUser","message":"Before getUser","data":{"path":"/coach"},"timestamp":1770433486590,"sessionId":"debug-session","hypothesisId":"H2"}
+{"location":"middleware.ts:success","message":"Middleware completed","data":{"path":"/coach"},"timestamp":1770433486782,"sessionId":"debug-session","hypothesisId":"H5"}
+{"location":"middleware.ts:root","message":"Root middleware entry","data":{"path":"/coach"},"timestamp":1770433487396,"sessionId":"debug-session","hypothesisId":"H5"}
+{"location":"middleware.ts:updateSession","message":"Middleware entry","data":{"path":"/coach","hasUrl":true,"hasKey":true,"urlLen":40,"keyPrefix":"sb_publishab"},"timestamp":1770433487396,"sessionId":"debug-session","hypothesisId":"H1"}
+{"location":"middleware.ts:beforeCreateClient","message":"Before createServerClient","data":{"path":"/coach"},"timestamp":1770433487397,"sessionId":"debug-session","hypothesisId":"H2"}
+{"location":"middleware.ts:beforeGetUser","message":"Before getUser","data":{"path":"/coach"},"timestamp":1770433487398,"sessionId":"debug-session","hypothesisId":"H2"}
+{"location":"middleware.ts:success","message":"Middleware completed","data":{"path":"/coach"},"timestamp":1770433487479,"sessionId":"debug-session","hypothesisId":"H5"}
+{"location":"middleware.ts:root","message":"Root middleware entry","data":{"path":"/coach"},"timestamp":1770433487569,"sessionId":"debug-session","hypothesisId":"H5"}
+{"location":"middleware.ts:updateSession","message":"Middleware entry","data":{"path":"/coach","hasUrl":true,"hasKey":true,"urlLen":40,"keyPrefix":"sb_publishab"},"timestamp":1770433487569,"sessionId":"debug-session","hypothesisId":"H1"}
+{"location":"middleware.ts:beforeCreateClient","message":"Before createServerClient","data":{"path":"/coach"},"timestamp":1770433487569,"sessionId":"debug-session","hypothesisId":"H2"}
+{"location":"middleware.ts:beforeGetUser","message":"Before getUser","data":{"path":"/coach"},"timestamp":1770433487570,"sessionId":"debug-session","hypothesisId":"H2"}
+{"location":"middleware.ts:success","message":"Middleware completed","data":{"path":"/coach"},"timestamp":1770433487633,"sessionId":"debug-session","hypothesisId":"H5"}
+{"location":"middleware.ts:root","message":"Root middleware entry","data":{"path":"/coach/dashboard"},"timestamp":1770433488232,"sessionId":"debug-session","hypothesisId":"H5"}
+{"location":"middleware.ts:updateSession","message":"Middleware entry","data":{"path":"/coach/dashboard","hasUrl":true,"hasKey":true,"urlLen":40,"keyPrefix":"sb_publishab"},"timestamp":1770433488232,"sessionId":"debug-session","hypothesisId":"H1"}
+{"location":"middleware.ts:beforeCreateClient","message":"Before createServerClient","data":{"path":"/coach/dashboard"},"timestamp":1770433488233,"sessionId":"debug-session","hypothesisId":"H2"}
+{"location":"middleware.ts:beforeGetUser","message":"Before getUser","data":{"path":"/coach/dashboard"},"timestamp":1770433488234,"sessionId":"debug-session","hypothesisId":"H2"}
+{"location":"middleware.ts:success","message":"Middleware completed","data":{"path":"/coach/dashboard"},"timestamp":1770433488317,"sessionId":"debug-session","hypothesisId":"H5"}
+{"location":"middleware.ts:root","message":"Root middleware entry","data":{"path":"/coach/dashboard"},"timestamp":1770433574120,"sessionId":"debug-session","hypothesisId":"H5"}
+{"location":"middleware.ts:updateSession","message":"Middleware entry","data":{"path":"/coach/dashboard","hasUrl":true,"hasKey":true,"urlLen":40,"keyPrefix":"sb_publishab"},"timestamp":1770433574120,"sessionId":"debug-session","hypothesisId":"H1"}
+{"location":"middleware.ts:beforeCreateClient","message":"Before createServerClient","data":{"path":"/coach/dashboard"},"timestamp":1770433574121,"sessionId":"debug-session","hypothesisId":"H2"}
+{"location":"middleware.ts:beforeGetUser","message":"Before getUser","data":{"path":"/coach/dashboard"},"timestamp":1770433574122,"sessionId":"debug-session","hypothesisId":"H2"}
+{"location":"middleware.ts:success","message":"Middleware completed","data":{"path":"/coach/dashboard"},"timestamp":1770433574248,"sessionId":"debug-session","hypothesisId":"H5"}
+{"location":"middleware.ts:root","message":"Root middleware entry","data":{"path":"/coach/dashboard"},"timestamp":1770433585321,"sessionId":"debug-session","hypothesisId":"H5"}
+{"location":"middleware.ts:updateSession","message":"Middleware entry","data":{"path":"/coach/dashboard","hasUrl":true,"hasKey":true,"urlLen":40,"keyPrefix":"sb_publishab"},"timestamp":1770433585321,"sessionId":"debug-session","hypothesisId":"H1"}
+{"location":"middleware.ts:beforeCreateClient","message":"Before createServerClient","data":{"path":"/coach/dashboard"},"timestamp":1770433585321,"sessionId":"debug-session","hypothesisId":"H2"}
+{"location":"middleware.ts:beforeGetUser","message":"Before getUser","data":{"path":"/coach/dashboard"},"timestamp":1770433585322,"sessionId":"debug-session","hypothesisId":"H2"}
+{"location":"middleware.ts:success","message":"Middleware completed","data":{"path":"/coach/dashboard"},"timestamp":1770433585434,"sessionId":"debug-session","hypothesisId":"H5"}
