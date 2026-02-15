@@ -29,7 +29,7 @@ export default async function ParentEventDetailPage({
     .or(`parent_id.eq.${parent.id},parent2_id.eq.${parent.id}`);
 
   const myPlayerIds = myPlayers?.map((p) => p.id) ?? [];
-  const teamIds = [...new Set(myPlayers?.map((p) => p.team_id) ?? [])];
+  const teamIds = Array.from(new Set(myPlayers?.map((p) => p.team_id) ?? []));
 
   if (teamIds.length === 0) notFound();
 

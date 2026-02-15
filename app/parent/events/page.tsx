@@ -21,7 +21,7 @@ export default async function ParentEventsPage() {
     .select("id, team_id")
     .or(`parent_id.eq.${parent.id},parent2_id.eq.${parent.id}`);
 
-  const teamIds = [...new Set(players?.map((p) => p.team_id) ?? [])];
+  const teamIds = Array.from(new Set(players?.map((p) => p.team_id) ?? []));
   if (teamIds.length === 0) {
     return (
       <div>

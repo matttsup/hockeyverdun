@@ -30,7 +30,7 @@ export default async function CoachPlayersPage() {
     .order("name");
 
   const players = playersRaw ?? [];
-  const parentIds = [...new Set(players.map((p) => p.parent_id).filter(Boolean))];
+  const parentIds = Array.from(new Set(players.map((p) => p.parent_id).filter(Boolean)));
   let parentsMap = new Map<string, { id: string; name: string; email: string; user_id?: string | null }>();
   if (parentIds.length > 0) {
     const { data: parentsData } = await supabase
