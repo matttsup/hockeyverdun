@@ -30,6 +30,7 @@ export default async function CoachPlayersPage() {
     .order("name");
 
   const players = playersRaw ?? [];
+  // IDs uniques des parents (Array.from pour compatibilité build TypeScript/Vercel)
   const parentIds = Array.from(new Set(players.map((p) => p.parent_id).filter(Boolean)));
   let parentsMap = new Map<string, { id: string; name: string; email: string; user_id?: string | null }>();
   if (parentIds.length > 0) {
